@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+.semibold-18{
+    font-family: "Poppins",sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+}
+regular-18{
+    font-family: "Poppins",sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+}
+.regular-16{
+    font-family: "Poppins",sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+}
+.bold-24{
+    font-family: "Poppins",sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+}
+.regular-24{
+    font-family: "Poppins",sans-serif;
+    font-weight: 300;
+    font-size: 24px;
+}
+.regular-26{
+    font-family: "Poppins",sans-serif;
+    font-weight: 300;
+    font-size: 26px;
+}
+.regular-12{
+    font-family: "Poppins",sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+}
+.regular-23{
+    font-family: "Poppins",sans-serif;
+    font-weight: 300;
+    font-size: 23px;
+}
+.regular-20{
+    font-family: "Poppins",sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+}
+.bold-20{
+    font-family: "Poppins",sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+}
+.flex-rows{
+    display: flex;
+    flex-direction: row;
+}
+.flex-columns{
+    display: flex;
+    flex-direction: column;
+}
+.flex-between{
+    display: flex;
+    justify-content: space-between;
+}
+.container{
+    width: 80%;
+    background-image: url("Mid-Term/imgs/background.png");
+    margin: 0 auto;
+    box-shadow: 5px 5px 15px #6e6e6a;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.col-left{
+    width:40% ;
+    gap:20px;
+    padding-top: 6%;
+    padding-left: 8%;
+}
+.img-clock{
+    width: 70%;
+}
+.col-left ul{
+    list-style: none;
+    padding-left: 24%;
+}
+.col-left ul a{
+    font-size: 70px;
+    text-align: center;
+    color:rgb(124, 124, 124);
+}
+.col-left ul a:focus{
+    color:black;
+}
+.arrowleft{
+    margin-right: 10px;
+}
+.col-right{
+    width:60% ;
+    padding-top: 6%;
+    padding-left: 8%;
+}
+.card-box{
+    width: 70%;
+    background: linear-gradient(to right, #ffffff50, #ffffff23);
+    box-shadow: 15px 19px 25px #00000005;
+    border: 2px solid rgb(192, 192, 192);
+    border-radius: 20px;
+    margin-bottom: 5%;
+    margin-top: 5%;
+}
+.logo-visa{
+    width: 20%;
+    margin-left: 70%;
+    margin-top: 8%;
+    margin-bottom: 5%;
+}
+.chip-image{
+    width: 13%;
+    margin-left: 8%;
+    margin-bottom: 5%;
+}
+.card-number{
+    margin-left: 15%;
+    margin-bottom: 5%;
+}
+.card-info{
+    margin-left: 8%;
+    margin-bottom: 8%;
+    gap:20px;
+}
+.card-input{
+    gap:10px;
+    margin-bottom: 2%;
+}
+.card-input input{
+    height: 40px;
+    width: 70%;
+    border:none;
+    border-bottom: 2px solid black;
+    background-color: transparent;
+    color:white
+}
+.card-input input:focus{
+    outline: none;
+}
+.card-input-rows{
+    width: 500px;
+}
+.button-container{
+    margin-top: 40px;
+}
+.button-container label{
+    background-color: black;
+    color: white;
+    padding:10px 40px;
+}
+.button-container input{
+    padding: 10px 40px;
+    border: none;
+}
+input[id="checkbox"]{
+    color: black;
+}
+span{
+    color:white;
+}
+.button-container input:hover{
+    background-color: rgb(136, 136, 136);
+    outline: none;
+}
